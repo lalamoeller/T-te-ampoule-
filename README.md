@@ -1,1 +1,0 @@
-# T-te-ampoule-
